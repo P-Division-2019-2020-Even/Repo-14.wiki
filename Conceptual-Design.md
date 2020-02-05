@@ -14,7 +14,7 @@
 |8.|elevating the platform|
 |9.|changing direction of machine|
 |10.|Casing the Machine|
-|11.|Keeping a count of disc thrown| 
+|11.|Keeping a count of a disc is thrown | 
 
 ***
 # 2.1 Function Tree
@@ -26,7 +26,7 @@
 
 ![WhatsApp Image 2020-02-05 at 11 44 16 AM (1)](https://user-images.githubusercontent.com/57837087/73831428-5761a780-482c-11ea-8796-6bb964635be1.jpeg)
  
-## 2.3.1 Sub systems Identified
+## 2.3.1 Subsystems Identified
 
 1.storage of disc
 
@@ -51,3 +51,63 @@
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200205-WA0015%20new.jpg)
 
 #2.6 Concept Selection 
+
+##2.6.1
+
+Table 7: Assigned weights to objectives
+
+| Objectives| Weightage|
+|-|-|
+|safety|8|
+|Ease of use| 9|
+|Portability|6|
+|Use of standard parts| 7|
+|cost|5|  
+ 
+
+
+##2.6.2
+        PUGH CHART
+|objectives|weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
+|-|-|-|-|-|-|
+|safety|8|-|-|Datum|+|
+|Ease of use|9|--|Datum|++|+|
+|Portability|6|++|-|Datum|-|
+|Use of standard parts|7|-|-|Datum|+|
+|cost|5|+|-|Datum|-|
+|+score||||||
+|-score||||||
+|total||||||
+
+##2.6.3##
+
+Justifications:
+
+|Design Idea No|Objective| Score given |        Justification          |
+|-|-|-|-|
+|1|safety|-|It may cause injury and it may also hit the user|
+| |Ease of use|--|It is not automatic and require more effort|
+||Portability|++|Machine is lighter and movable|
+| |Use of standard parts|+| Here parts are easily avaliable|
+| |cost|+|Parts are not so costly|
+|2 |safety|-|It may cause injuries|
+| |Ease of use|+|It doesn't require effort|
+||Portability|-|It requires effort to carry machine |
+| |Use of standard parts|-|spare parts are not easily avaliable|
+| |cost|-|Machine parts are costly|
+|3|safety|Datum|It doesn't cause injuries |
+| |Ease of use|Datum|It is semiautomatic and doesn't require much effort |
+| |Portability|Datum|It is moveable |
+| |Use of standard parts|Datum|Parts are easily available |
+| |cost|Datum|Parts are not too costly|
+|4|safety|+|It do not cause injuries |
+| |Ease of use|+|It is semiautomatic |
+||Portability|-|Machine is not easy to carry |
+| |Use of standard parts|+|All parts are available easily|
+| |cost|-|Parts are costly| 
+
+
+
+
+
+
