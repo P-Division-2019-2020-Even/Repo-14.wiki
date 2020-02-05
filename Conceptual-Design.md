@@ -25,3 +25,13 @@
 
 
 ![WhatsApp Image 2020-02-05 at 11 44 16 AM (1)](https://user-images.githubusercontent.com/57837087/73831428-5761a780-482c-11ea-8796-6bb964635be1.jpeg)
+ 
+## 2.3.1 Sub systems Identified
+
+1.storage of disc
+
+2.launching of disc
+
+3.casing
+
+4.Process completion indicator
