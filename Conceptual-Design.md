@@ -23,3 +23,6 @@
 
 
 # 2.2 Function clustering 
+
+
+![WhatsApp Image 2020-02-05 at 11 44 16 AM (1)](https://user-images.githubusercontent.com/57837087/73831428-5761a780-482c-11ea-8796-6bb964635be1.jpeg)
