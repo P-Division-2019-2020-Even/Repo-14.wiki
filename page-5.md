@@ -1,6 +1,7 @@
 # 2.Conceptual design and product architecture
 2.1 Establishing functions 
                                      Table 6: List all of the functions:
+
 |Serial no|Functions|
 |-----|-----|
 |1.|Storing the disc|
