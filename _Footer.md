@@ -1,3 +1,4 @@
+
 Table 7: Assigned weights to objectives
 
 | Objectives| Weightage|
