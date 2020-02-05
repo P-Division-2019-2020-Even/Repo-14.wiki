@@ -42,4 +42,3 @@
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200205-WA0009.jpg)
 
 ##2.5.2 Concept 2
-![](IMG-20200205-WA0010.jpg)
