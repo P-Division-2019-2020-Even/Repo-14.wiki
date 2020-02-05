@@ -49,3 +49,5 @@
 
 ##2.5.4 Concept 4
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200205-WA0015%20new.jpg)
+
+#2.6 Concept Selection 
