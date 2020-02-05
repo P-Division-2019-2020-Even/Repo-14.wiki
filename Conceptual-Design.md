@@ -50,9 +50,9 @@
 ##2.5.4 Concept 4
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200205-WA0015%20new.jpg)
 
-#2.6 Concept Selection 
-
-##2.6.1
+#2.6 Concept Selection
+ 
+## 2.6.1
 
 Table 7: Assigned weights to objectives
 
@@ -65,22 +65,22 @@ Table 7: Assigned weights to objectives
 |cost|5|  
  
 
+## 2.6.2
 
-##2.6.2
         PUGH CHART
 |objectives|weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
 |safety|8|-|-|Datum|+|
-|Ease of use|9|--|Datum|++|+|
-|Portability|6|++|-|Datum|-|
+|Ease of use|9|--|+|Datum|+|
+|Portability|6|++|++|Datum|-|
 |Use of standard parts|7|-|-|Datum|+|
 |cost|5|+|-|Datum|-|
-|+score||||||
-|-score||||||
-|total||||||
+|+score||||0||
+|-score||||0||
+|total||||0||
 
-##2.6.3##
 
+## 2.6.3
 Justifications:
 
 |Design Idea No|Objective| Score given |        Justification          |
@@ -92,7 +92,7 @@ Justifications:
 | |cost|+|Parts are not so costly|
 |2 |safety|-|It may cause injuries|
 | |Ease of use|+|It doesn't require effort|
-||Portability|-|It requires effort to carry machine |
+||Portability|++|It doesn't require to carry machine |
 | |Use of standard parts|-|spare parts are not easily avaliable|
 | |cost|-|Machine parts are costly|
 |3|safety|Datum|It doesn't cause injuries |
@@ -105,6 +105,7 @@ Justifications:
 ||Portability|-|Machine is not easy to carry |
 | |Use of standard parts|+|All parts are available easily|
 | |cost|-|Parts are costly| 
+
 
 
 
