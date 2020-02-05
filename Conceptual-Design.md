@@ -19,8 +19,7 @@
 ***
 # 2.1 Function Tree
 
-![WhatsApp Image 2020-02-05 at 3 23 49 PM](https://user-images.githubusercontent.com/57837087/73831140-d3a7bb00-482b-11ea-97d9-00df273bb5be.jpeg)
-
+![WhatsApp Image 2020-02-05 at 3 31 10 PM](https://user-images.githubusercontent.com/57837087/73831631-adcee600-482c-11ea-82b1-a93aa04b7a66.jpeg)
 
 # 2.2 Function clustering 
 
