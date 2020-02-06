@@ -37,8 +37,7 @@
 4.Process completion indicator
 
 #2.4 Establishing Means - Morphological Chart
-
-
+![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(3).png)
 # 2.5 Concept Generation
 
 ##2.5.1 Concept 1
