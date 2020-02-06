@@ -73,11 +73,11 @@
         PUGH CHART
 |objectives|weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
-|safety|8|-|-|Datum|+|
-|Ease of use|9|-|+|Datum|+|
-|Portability|6|++|++|Datum|-|
-|Use of standard parts|7|-|-|Datum|++|
-|cost|5|+|-|Datum|-|
+|safety|8|--|--|Datum|+|
+|Ease of use|9|-|-|Datum|+|
+|Portability|6|++|-|Datum|-|
+|Use of standard parts|7|-|+|Datum|++|
+|cost|5|-|+|Datum|-|
 |+score||+17|+21|0|+31|
 |-score||-24|-20|0|-11|
 |total||-7|1|0|20|
