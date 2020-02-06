@@ -41,7 +41,7 @@
 # 2.5 Concept Generation
 
 ##2.5.1 Concept 1
-![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200205-WA0009.jpg)
+
 
 ##2.5.2 Concept 2
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200205-WA0010.jpg)
