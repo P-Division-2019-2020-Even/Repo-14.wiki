@@ -44,7 +44,7 @@
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG_20200206_153148.jpg)
 
 ##2.5.2 Concept 2
-
+![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG_20200206_155051.jpg)
 ##2.5.3 Concept 3
 ![](https://github.com/P-Division-2019-2020-Even/Repo-14/blob/master/IMG_20200206_154350.jpg)
 ##2.5.4 Concept 4
