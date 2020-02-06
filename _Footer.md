@@ -16,13 +16,13 @@ Table 7: Assigned weights to objectives
 |objectives|weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
 |safety|8|-|-|Datum|+|
-|Ease of use|9|--|+|Datum|+|
+|Ease of use|9|-|+|Datum|+|
 |Portability|6|++|++|Datum|-|
-|Use of standard parts|7|-|-|Datum|+|
+|Use of standard parts|7|-|-|Datum|++|
 |cost|5|+|-|Datum|-|
-|+score||||0||
-|-score||||0||
-|total||||0||
+|+score||+17|+21|0|+31|
+|-score||-24|-20|0|-11|
+|total||-7|1|0|20|
 
 
 Justifications:
@@ -30,9 +30,9 @@ Justifications:
 |Design Idea No|Objective| Score given |        Justification          |
 |-|-|-|-|
 |1|safety|-|It may cause injury and it may also hit the user|
-| |Ease of use|--|It is not automatic and require more effort|
+| |Ease of use|-|It is not automatic and requires more effort|
 ||Portability|++|Machine is lighter and movable|
-| |Use of standard parts|+| Here parts are easily avaliable|
+| |Use of standard parts|-| Here parts are easily avaliable|
 | |cost|+|Parts are not so costly|
 |2 |safety|-|It may cause injuries|
 | |Ease of use|+|It doesn't require effort|
@@ -47,7 +47,7 @@ Justifications:
 |4|safety|+|It do not cause injuries |
 | |Ease of use|+|It is semiautomatic |
 ||Portability|-|Machine is not easy to carry |
-| |Use of standard parts|+|All parts are available easily|
+| |Use of standard parts|++|All parts are available easily|
 | |cost|-|Parts are costly| 
 
 
